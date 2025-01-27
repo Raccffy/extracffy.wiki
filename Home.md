@@ -1,0 +1,1 @@
+Welcome to the Extracffy wiki! Extracffy is a tool specifically designed to extract obfuscated Minecraft resource packs.
